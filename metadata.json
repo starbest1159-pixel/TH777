@@ -1,0 +1,6 @@
+{
+  "name": "TH777 Admin Dashboard",
+  "description": "Lottery admin dashboard for betting management",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
